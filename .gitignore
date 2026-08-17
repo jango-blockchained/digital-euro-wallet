@@ -1,0 +1,29 @@
+# OS
+.DS_Store
+Thumbs.db
+
+# Editors
+.idea/
+.vscode/
+*.swp
+*~
+
+# Node (future monorepo)
+node_modules/
+dist/
+.turbo/
+.cache/
+coverage/
+*.tsbuildinfo
+.env
+.env.*
+!.env.example
+
+# Logs
+*.log
+npm-debug.log*
+
+# Local scratch
+scratch/
+tmp/
+.grok/
